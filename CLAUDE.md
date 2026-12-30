@@ -73,7 +73,7 @@ Dockerfile                   build com Gradle e runtime em eclipse-temurin:25-jr
 .github/workflows/           workflow.yml (build + testes em todo PR para a main) e release.yml
 ```
 
-Os pacotes seguem o layout da skill `java-clean-architecture` conforme forem surgindo:
+Os pacotes seguem o layout da skill `java-mvc-clean-architecture` conforme forem surgindo:
 `controller/`, `enums/`, `exceptions/`, `model/dto`, `model/entity`, `model/mapper`,
 `repository/`, `service/`; migrations em `src/main/resources/db/migration/`.
 
@@ -153,7 +153,7 @@ Mesmo modelo do PrismaAPI e do OrbitWeb:
 ## Convenções
 
 - Pacote raiz `br.com.orbitapi`; identificadores de negócio em português
-- Use a skill `java-clean-architecture` para qualquer código Java (layout, exceções, estilo e o
+- Use a skill `java-mvc-clean-architecture` para qualquer código Java (layout, exceções, estilo e o
   modelo de testes) e `release-project` para commitar ou abrir PR
 - `spring.jpa.open-in-view: false` — carregue o que a resposta precisa dentro da transação
 - Rotas vêm do `api-contrato.md` do OrbitWeb, em português e kebab-case sem acento, sob o prefixo
